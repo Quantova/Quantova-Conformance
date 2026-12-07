@@ -47,7 +47,7 @@ A conformance vector is only worth anything if it does not move. Once a value is
 
 ## Cryptography
 
-Hashing is SHA-3 and SHAKE from FIPS 202 and signatures are ML-DSA-65 from FIPS 204. There is no elliptic curve anywhere, and the hostile vectors exist to prove it. The stack cryptography is a from scratch reference implementation validated against the NIST vectors. It has not been independently audited, and the chain is at testnet.
+Hashing is SHA-3 and SHAKE from FIPS 202 and signatures are ML-DSA-65 from FIPS 204. There is no elliptic curve anywhere, and the hostile vectors exist to prove it. The stack cryptography is a from scratch reference implementation validated against the NIST vectors. The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
 
 ## Governance and license
 
